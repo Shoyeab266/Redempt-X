@@ -7,9 +7,6 @@
 -  Uptodown Website: [uptodown link](https://redemptx.en.uptodown.com/android/download)
 -  Search for RedemptX in PhonepeStore(indus app store)
 
-
- **Security Scan: [scan report]([https://www.virustotal.com/gui/file/8a25e3c948b049a84cd88b09373b1d8553a1383bd90b2b78d11e5cfb284d342e?nocache=1])
-
 ---
 
 ## Key Features
