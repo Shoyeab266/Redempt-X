@@ -2,8 +2,13 @@
 
 **Earn your screen time.** A 100% offline Android app locker that blocks distracting apps (like YouTube or Instagram) until you solve a set of **JEE Mains, JEE Advanced, NEET (Physics, Chemistry, Botany, Zoology), or Logical Reasoning** questions.
 
-- **Download Latest APK:** [GitHub Releases](https://github.com/Shoyeab266/Redempt-X/releases)
-- **Security Scan:** [VirusTotal Report]([https://www.virustotal.com/gui/file/8a25e3c948b049a84cd88b09373b1d8553a1383bd90b2b78d11e5cfb284d342e?nocache=1])
+- **Download (Use any 1 of 3):
+-  Latest APK:** [GitHub Releases](https://github.com/Shoyeab266/Redempt-X/releases)
+-  Uptodown Website: [uptodown link](https://redemptx.en.uptodown.com/android/download)
+-  Search for RedemptX in PhonepeStore(indus app store)
+
+
+- **Security Scan: [scan report]([https://www.virustotal.com/gui/file/8a25e3c948b049a84cd88b09373b1d8553a1383bd90b2b78d11e5cfb284d342e?nocache=1])
 
 ---
 
